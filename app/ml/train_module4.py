@@ -1,10 +1,10 @@
-"""train_module4.py — Behaviour module (v2, FIXED).
+"""train_module4.py - Behaviour module.
 
 Fixes over v1: the synthetic behavioural data was too separable -> the model
 saturated (real->0.00, fake->1.00). v2 regenerates the data with heavy class
 overlap, hard/ambiguous accounts, and light label noise, then trains a REGULARISED
 LogReg (best of the comparative set) with sigmoid CALIBRATION so confidences land
-in a realistic band. Still synthetic; real signal comes from Path B (spam rate).
+in a realistic band; real signal comes from Path B (spam rate).
 """
 import warnings; warnings.filterwarnings('ignore')
 import numpy as np, pandas as pd, joblib, os

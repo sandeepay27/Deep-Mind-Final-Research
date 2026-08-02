@@ -110,7 +110,7 @@ cd app/backend
 
 # create a Python 3.12 virtual environment (use the exact 3.12 interpreter path if you
 # have multiple Python versions installed, e.g. `py -3.12 -m venv venv` on Windows)
-python3.12 -m venv venv
+python -m venv venv
 
 # activate it
 source venv/bin/activate          # macOS/Linux
