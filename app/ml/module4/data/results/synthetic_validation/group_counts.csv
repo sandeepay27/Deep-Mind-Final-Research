@@ -1,0 +1,9 @@
+platform,is_fake,real_count,synthetic_count,combined_count
+Facebook,0,449,135,584
+Facebook,1,244,73,317
+Instagram,0,522,157,679
+Instagram,1,268,80,348
+Unknown,0,150,45,195
+Unknown,1,99,30,129
+X,0,431,129,560
+X,1,237,71,308
