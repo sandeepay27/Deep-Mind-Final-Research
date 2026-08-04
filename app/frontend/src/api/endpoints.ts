@@ -1,7 +1,7 @@
 import type {
   AnalyzeRequest, AnalyzeResponse, ModuleRequest, ModuleResponse, ModuleName,
   CollectRequest, CollectResponse, CommentSpamResponse, SampleProfile,
-  MetricsResponse, HealthResponse,
+  MetricsResponse, HealthResponse, Module4Datasets, CsvRow,
 } from './types'
 
 async function postJSON<TReq, TRes>(url: string, body: TReq): Promise<TRes> {
@@ -44,3 +44,28 @@ export const getSamples = () => getJSON<SampleProfile[]>('/api/samples')
 export const getMetrics = () => getJSON<MetricsResponse>('/api/metrics')
 
 export const getHealth = () => getJSON<HealthResponse>('/api/health')
+
+export const getModule4Datasets = () => getJSON<Module4Datasets>('/results/module4_datasets.json')
+
+async function getText(url: string): Promise<string> {
+  const res = await fetch(url)
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText}`)
+  return res.text()
+}
+
+/** Minimal CSV reader for the results/*.csv files — plain comma split, no quoted commas. */
+export function parseCsv(text: string): CsvRow[] {
+  const lines = text.trim().split(/\r?\n/).filter((l) => l.length > 0)
+  if (lines.length === 0) return []
+  const header = lines[0].split(',')
+  return lines.slice(1).map((line) => {
+    const cells = line.split(',')
+    const row: CsvRow = {}
+    header.forEach((h, i) => { row[h] = (cells[i] ?? '').trim() })
+    return row
+  })
+}
+
+export const getCsvText = (url: string) => getText(url)
+
+export const getCsvRows = (url: string) => getText(url).then(parseCsv)
