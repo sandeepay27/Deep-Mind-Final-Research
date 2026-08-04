@@ -173,7 +173,7 @@ SAMPLES = [
             "tagged_posts_available": 1, "story_highlights_available": 1,
             "pinned_posts_available": 0, "location_available": 1, "video_count": 22,
             "caption_similarity_score": 0.48, "content_similarity_score": 0.51,
-            "follow_unfollow_rate": 22.0, "spam_comments_rate": 28.0, "generic_comment_rate": 35.0,
+            "follow_unfollow_rate": 2.2, "spam_comments_rate": 18.0, "generic_comment_rate": 15.0,
         },
         "comments": [
             "Love this shot, where was it taken?",
@@ -197,8 +197,8 @@ SAMPLES = [
             "profile_pic_available": 1, "cover_photo_available": 1, "account_public": 1,
             "tagged_posts_available": 0, "story_highlights_available": 0,
             "pinned_posts_available": 1, "location_available": 1, "video_count": 3,
-            "caption_similarity_score": 0.42, "content_similarity_score": 0.39,
-            "follow_unfollow_rate": 15.0, "spam_comments_rate": 18.0, "generic_comment_rate": 30.0,
+            "caption_similarity_score": 0.32, "content_similarity_score": 0.39,
+            "follow_unfollow_rate": 2.5, "spam_comments_rate": 12.0, "generic_comment_rate": 30.0,
         },
         "comments": [
             "Best sourdough in town, highly recommend",
