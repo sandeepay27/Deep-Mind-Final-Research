@@ -134,6 +134,37 @@ export interface MetricsResponse {
   results_md_url: string
 }
 
+/** One parsed row of a results/*.csv file — every cell stays a string. */
+export type CsvRow = Record<string, string>
+
+export interface Module4SampleRow {
+  platform: string | null
+  caption_similarity_score: number | null
+  content_similarity_score: number | null
+  follow_unfollow_rate: number | null
+  spam_comments_rate: number | null
+  generic_comment_rate: number | null
+  is_fake: number
+  data_source: string | null
+}
+
+export interface Module4Dataset {
+  key: string
+  file: string
+  note: string
+  rows: number
+  genuine: number
+  fake: number
+  source: string
+  sample: Module4SampleRow[]
+}
+
+export interface Module4Datasets {
+  features: string[]
+  target: string
+  datasets: Module4Dataset[]
+}
+
 export interface HealthResponse {
   status: string
   models: Record<string, boolean>

@@ -1,0 +1,317 @@
+{
+  "features": [
+    "caption_similarity_score",
+    "content_similarity_score",
+    "follow_unfollow_rate",
+    "spam_comments_rate",
+    "generic_comment_rate"
+  ],
+  "target": "is_fake",
+  "datasets": [
+    {
+      "key": "combined",
+      "file": "module4_combined.csv",
+      "note": "Training set = real_train + synthetic",
+      "rows": 3120,
+      "genuine": 2018,
+      "fake": 1102,
+      "source": "real+synthetic",
+      "sample": [
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.916,
+          "content_similarity_score": 0.728,
+          "follow_unfollow_rate": 61.025,
+          "spam_comments_rate": 101.0,
+          "generic_comment_rate": 96.0,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 1.0,
+          "content_similarity_score": 0.83,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 147.514,
+          "generic_comment_rate": 43.181,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.357,
+          "content_similarity_score": 0.661,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 8.0,
+          "generic_comment_rate": 142.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.555,
+          "content_similarity_score": 0.539,
+          "follow_unfollow_rate": 177.0,
+          "spam_comments_rate": 147.0,
+          "generic_comment_rate": 66.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.632,
+          "content_similarity_score": 0.487,
+          "follow_unfollow_rate": 369.0,
+          "spam_comments_rate": 6.0,
+          "generic_comment_rate": 66.0,
+          "is_fake": 0,
+          "data_source": "real"
+        }
+      ]
+    },
+    {
+      "key": "real_train",
+      "file": "module4_real_train.csv",
+      "note": "Real accounts used for training",
+      "rows": 2400,
+      "genuine": 1552,
+      "fake": 848,
+      "source": "real",
+      "sample": [
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 1.0,
+          "content_similarity_score": 0.139,
+          "follow_unfollow_rate": 182.0,
+          "spam_comments_rate": 98.0,
+          "generic_comment_rate": 113.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.655,
+          "content_similarity_score": 0.694,
+          "follow_unfollow_rate": 70.0,
+          "spam_comments_rate": 156.0,
+          "generic_comment_rate": 97.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 0.151,
+          "content_similarity_score": 0.184,
+          "follow_unfollow_rate": 440.0,
+          "spam_comments_rate": 84.0,
+          "generic_comment_rate": 19.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.257,
+          "content_similarity_score": 0.517,
+          "follow_unfollow_rate": 307.0,
+          "spam_comments_rate": 137.0,
+          "generic_comment_rate": 63.0,
+          "is_fake": 1,
+          "data_source": "real"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.72,
+          "content_similarity_score": 0.51,
+          "follow_unfollow_rate": 163.0,
+          "spam_comments_rate": 51.0,
+          "generic_comment_rate": 49.0,
+          "is_fake": 0,
+          "data_source": "real"
+        }
+      ]
+    },
+    {
+      "key": "synthetic",
+      "file": "module4_synthetic.csv",
+      "note": "Synthetic accounts (augmentation)",
+      "rows": 720,
+      "genuine": 466,
+      "fake": 254,
+      "source": "synthetic",
+      "sample": [
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 1.0,
+          "content_similarity_score": 0.101,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 91.0,
+          "generic_comment_rate": 108.0,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 0.607,
+          "content_similarity_score": 0.438,
+          "follow_unfollow_rate": 127.046,
+          "spam_comments_rate": 162.0,
+          "generic_comment_rate": 84.0,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.574,
+          "content_similarity_score": 1.0,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 172.324,
+          "generic_comment_rate": 92.648,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "Facebook",
+          "caption_similarity_score": 0.322,
+          "content_similarity_score": 0.515,
+          "follow_unfollow_rate": 493.0,
+          "spam_comments_rate": 195.0,
+          "generic_comment_rate": 139.0,
+          "is_fake": 1,
+          "data_source": "synthetic"
+        },
+        {
+          "platform": "Unknown",
+          "caption_similarity_score": 0.227,
+          "content_similarity_score": 1.0,
+          "follow_unfollow_rate": 410.766,
+          "spam_comments_rate": 75.06,
+          "generic_comment_rate": 88.383,
+          "is_fake": 0,
+          "data_source": "synthetic"
+        }
+      ]
+    },
+    {
+      "key": "real",
+      "file": "module4_real.csv",
+      "note": "Full real corpus",
+      "rows": 3000,
+      "genuine": 1940,
+      "fake": 1060,
+      "source": "real",
+      "sample": [
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.699,
+          "content_similarity_score": 0.579,
+          "follow_unfollow_rate": 456.0,
+          "spam_comments_rate": null,
+          "generic_comment_rate": 5.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": null,
+          "caption_similarity_score": null,
+          "content_similarity_score": 0.103,
+          "follow_unfollow_rate": 98.0,
+          "spam_comments_rate": null,
+          "generic_comment_rate": 141.0,
+          "is_fake": 1,
+          "data_source": "real"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.858,
+          "content_similarity_score": 0.311,
+          "follow_unfollow_rate": 136.0,
+          "spam_comments_rate": 171.0,
+          "generic_comment_rate": 62.0,
+          "is_fake": 1,
+          "data_source": "real"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.176,
+          "content_similarity_score": 0.076,
+          "follow_unfollow_rate": 186.0,
+          "spam_comments_rate": 46.0,
+          "generic_comment_rate": 117.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 0.266,
+          "content_similarity_score": 0.556,
+          "follow_unfollow_rate": 35.0,
+          "spam_comments_rate": 184.0,
+          "generic_comment_rate": 64.0,
+          "is_fake": 0,
+          "data_source": "real"
+        }
+      ]
+    },
+    {
+      "key": "real_test",
+      "file": "module4_real_test.csv",
+      "note": "Held-out REAL accounts (evaluation)",
+      "rows": 600,
+      "genuine": 388,
+      "fake": 212,
+      "source": "real",
+      "sample": [
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 1.0,
+          "content_similarity_score": 0.708,
+          "follow_unfollow_rate": 69.0,
+          "spam_comments_rate": 61.0,
+          "generic_comment_rate": 63.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "Unknown",
+          "caption_similarity_score": 0.691,
+          "content_similarity_score": 0.637,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 91.0,
+          "generic_comment_rate": 99.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 1.0,
+          "content_similarity_score": 0.079,
+          "follow_unfollow_rate": 252.0,
+          "spam_comments_rate": 172.0,
+          "generic_comment_rate": 58.0,
+          "is_fake": 0,
+          "data_source": "real"
+        },
+        {
+          "platform": "X",
+          "caption_similarity_score": 0.613,
+          "content_similarity_score": 0.663,
+          "follow_unfollow_rate": 453.0,
+          "spam_comments_rate": 170.0,
+          "generic_comment_rate": 142.0,
+          "is_fake": 1,
+          "data_source": "real"
+        },
+        {
+          "platform": "Instagram",
+          "caption_similarity_score": 0.555,
+          "content_similarity_score": 0.44,
+          "follow_unfollow_rate": 276.0,
+          "spam_comments_rate": 33.0,
+          "generic_comment_rate": 2.0,
+          "is_fake": 0,
+          "data_source": "real"
+        }
+      ]
+    }
+  ]
+}

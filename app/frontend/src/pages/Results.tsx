@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Skeleton } from '@/components/ui/Skeleton'
 import { ErrorBanner } from '@/components/ErrorBanner'
 import { ImageLightbox } from '@/components/ImageLightbox'
+import { Module4ResultsPanel } from '@/components/Module4ResultsPanel'
 import { useCountUp } from '@/lib/useCountUp'
 
 const CATEGORY_ORDER = ['module1', 'module2', 'module3', 'module4', 'comment_spam', 'fusion', 'overall'] as const
@@ -176,6 +177,14 @@ export function Results() {
 
           {/* figure galleries */}
           {grouped && CATEGORY_ORDER.filter((c) => grouped[c]?.length).map((category) => (
+            category === 'module4' ? (
+              <Card key={category}>
+                <CardHeader><CardTitle>{CATEGORY_LABELS[category]}</CardTitle></CardHeader>
+                <CardContent>
+                  <Module4ResultsPanel figures={grouped.module4 ?? []} onZoom={setLightbox} />
+                </CardContent>
+              </Card>
+            ) : (
             <Card key={category}>
               <CardHeader><CardTitle>{CATEGORY_LABELS[category]}</CardTitle></CardHeader>
               <CardContent className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -198,6 +207,7 @@ export function Results() {
                 })}
               </CardContent>
             </Card>
+            )
           ))}
         </>
       )}
