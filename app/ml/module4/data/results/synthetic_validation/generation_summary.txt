@@ -1,0 +1,89 @@
+MODULE 4 - SYNTHETIC DATA VALIDATION
+====================================
+
+Generation Method
+------------------
+Conditional Gaussian Copula
+
+Random State
+------------
+42
+
+Synthetic Augmentation Ratio
+-----------------------------
+30.0%
+
+Dataset Sizes
+-------------
+Real training data      : 2400
+Synthetic data           : 720
+Combined data            : 3120
+
+Data Source Labels
+------------------
+Real rows                : data_source = "real"
+Synthetic rows           : data_source = "synthetic"
+
+Class Distribution
+------------------
+Real accounts in real data
+: 1552
+
+Fake accounts in real data
+: 848
+
+Real accounts in synthetic data
+: 466
+
+Fake accounts in synthetic data
+: 254
+
+Statistical Validation
+----------------------
+
+Average KS statistic
+: 0.0267
+
+Features with KS < 0.10
+: 5/5
+
+Mean absolute correlation difference
+: 0.0291
+
+Interpretation
+--------------
+A lower KS statistic indicates greater similarity
+between real and synthetic feature distributions.
+
+A smaller absolute correlation difference indicates
+better preservation of relationships between behavioural
+features.
+
+The feature-statistics image compares:
+- Mean
+- Median
+- Standard deviation
+- Minimum
+- Maximum
+
+for all five behavioural features.
+
+Research Data Leakage Control
+-----------------------------
+Synthetic data was generated exclusively from the
+real training dataset.
+
+The test dataset was not used during synthetic
+data generation or synthetic-data validation.
+
+The untouched test dataset should be used only for
+final downstream ML evaluation.
+
+Important
+---------
+Good statistical similarity does not automatically
+mean that synthetic data improves classification.
+
+The appropriate research question is whether adding
+synthetic data to the training data improves or
+maintains model generalization on an untouched test set.

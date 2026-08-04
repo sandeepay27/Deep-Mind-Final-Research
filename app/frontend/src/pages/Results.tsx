@@ -39,7 +39,6 @@ const SUFFIX_LABELS: Record<string, string> = {
   roc: 'ROC curve',
   top_tokens: 'Top tokens',
   model_comparison: 'Model comparison',
-  bss_distribution: 'Suspicion score distribution',
   comparison: 'Comparison',
 }
 

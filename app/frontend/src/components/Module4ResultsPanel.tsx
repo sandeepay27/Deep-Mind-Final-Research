@@ -22,7 +22,7 @@ const TAB_CAPTIONS: Record<Tab, string> = {
 /** Figure stems (filename after `module4_`, minus `.png`) that belong to each tab, in display order. */
 const TAB_FIGURES: Record<Tab, string[]> = {
   comparison: ['model_comparison', 'roc_comparison', 'pr_comparison', 'confusion_comparison'],
-  final: ['roc', 'pr', 'confusion', 'importance', 'bss_distribution'],
+  final: ['roc', 'pr', 'confusion', 'importance'],
   datasets: ['class_distribution', 'feature_distributions', 'correlation_heatmap', 'boxplots_by_class'],
 }
 
@@ -35,7 +35,6 @@ const FIGURE_LABELS: Record<string, string> = {
   pr: 'Precision-recall curve',
   confusion: 'Confusion matrix',
   importance: 'Feature importance',
-  bss_distribution: 'Suspicion score distribution',
   class_distribution: 'Class distribution',
   feature_distributions: 'Feature distributions',
   correlation_heatmap: 'Correlation heatmap',
